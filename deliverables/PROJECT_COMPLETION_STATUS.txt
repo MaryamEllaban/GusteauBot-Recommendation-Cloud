@@ -1,0 +1,54 @@
+GUSTEAUBOT PROJECT - COMPLETION STATUS
+=======================================
+
+IMPLEMENTED PROJECT STACK
+- React + Vite frontend
+- FastAPI backend
+- PostgreSQL database
+- Docker Compose local deployment
+
+LIVE RECOMMENDATION MODEL
+- H2: Item-Based Collaborative Filtering
+- FunkSVD Matrix Factorization
+- Knowledge-Based scoring
+- Weights: Item-CF 0.20, MF 0.20, KB 0.60
+- Knowledge-Based subweights: Category 0.60, Budget 0.40
+
+OTHER APPROACHES
+- Content-Based: live endpoint implemented; end-to-end UI verification
+  and independent validation should be confirmed.
+- Demographic: offline statistical experiment.
+- Popularity and other baselines: offline comparisons.
+
+EXPERIMENTS
+- Existing experiment artifacts are reused.
+- The full 13-stage experiment pipeline was not rerun.
+- Rating-prediction results and the 1000-user ranking experiment
+  are separate evaluation contexts and must not be merged.
+
+KNOWN LIMITATIONS
+- Dietary filtering is not guaranteed because verified ingredient
+  and allergen metadata is not available.
+- Demographic analysis did not establish corrected significant
+  item-level effects.
+- Content-Based live performance needs separate validation.
+
+MANUAL SUBMISSION ITEMS
+- Add university and faculty information.
+- Add all eight team members' names.
+- Add supervisor and teaching assistant names.
+- Review the final PDF and editable DOCX.
+- Test login, rating submission, H2 recommendations and Content-Based
+  recommendations in the browser.
+- Verify cold-start behavior in the running application.
+- Deploy to the required Ubuntu 24 server or cloud environment,
+  if required by the course.
+- Record server IP, access instructions and deployment evidence.
+- Verify clean-machine installation and restoration.
+
+ENVIRONMENT NOTE
+The current development environment is WSL2 Ubuntu 22.04.5.
+This is not evidence of deployment on Ubuntu 24 or a public cloud server.
+
+This status file intentionally distinguishes implemented features,
+offline experiments, and remaining verification tasks.

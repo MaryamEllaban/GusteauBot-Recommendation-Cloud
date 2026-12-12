@@ -1,0 +1,58 @@
+# Environment files and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+id_rsa
+id_ed25519
+credentials.json
+secrets.json
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Node / frontend build
+node_modules/
+dist/
+build/
+frontend/.vite/
+
+# IDE and operating system
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Generated reports and experiments
+reports/
+experiments/
+
+# Logs
+*.log
+*.out
+
+# Backups and archives
+*.bak
+*.bak_*
+*.backup
+*.backup_*
+*.old
+*.zip
+*.tar
+*.tar.gz
+*.dump
+
+# Temporary files
+*.tmp
+*.swp
+*~
+
+# Internal context and working notes
+implementation_context.txt

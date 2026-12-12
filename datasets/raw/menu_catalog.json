@@ -1,0 +1,1342 @@
+[
+  {
+    "item_id": "GJ001",
+    "name_en": "Kobbehah",
+    "name_ar": "كبيبة برغل",
+    "category": "Appetizers",
+    "price_egp": 110,
+    "description": "",
+    "source_page": 3,
+    "notes": "Transcribed spelling as printed; verify with restaurant if needed."
+  },
+  {
+    "item_id": "GJ002",
+    "name_en": "Cheese Sambousek",
+    "name_ar": "سمبوسك جبن",
+    "category": "Appetizers",
+    "price_egp": 110,
+    "description": "",
+    "source_page": 3,
+    "notes": ""
+  },
+  {
+    "item_id": "GJ003",
+    "name_en": "Meat Sambousek",
+    "name_ar": "سمبوسك لحم",
+    "category": "Appetizers",
+    "price_egp": 80,
+    "description": "",
+    "source_page": 3,
+    "notes": ""
+  },
+  {
+    "item_id": "GJ004",
+    "name_en": "Wine Leaves",
+    "name_ar": "ورق عنب",
+    "category": "Appetizers",
+    "price_egp": 80,
+    "description": "",
+    "source_page": 3,
+    "notes": ""
+  },
+  {
+    "item_id": "GJ005",
+    "name_en": "Marinated Shrimps",
+    "name_ar": "جمبري البحر المتوسط المتبل",
+    "category": "Appetizers",
+    "price_egp": 210,
+    "description": "Served with exotic green leaves and rocca salad; topped with balsamic, lemon and olive oil dressing",
+    "source_page": 3,
+    "notes": ""
+  },
+  {
+    "item_id": "GJ006",
+    "name_en": "Oriental Salad, Tahina, Babaganoush, Beetroot, Hommose, Yogurt",
+    "name_ar": "طحينة، باباغنوج، بنجر، حمص بالطحينة، سلطة بلدي، زبادي",
+    "category": "Salads",
+    "price_egp": 30,
+    "description": "",
+    "source_page": 3,
+    "notes": ""
+  },
+  {
+    "item_id": "GJ007",
+    "name_en": "Mixed Garden Salad",
+    "name_ar": "سلطة الموسم الخضراء",
+    "category": "Salads",
+    "price_egp": 30,
+    "description": "Fresh tomatoes, cucumber, carrots, sweet pepper and lettuce; served with vinaigrette dressing",
+    "source_page": 3,
+    "notes": ""
+  },
+  {
+    "item_id": "GJ008",
+    "name_en": "Greek Salad",
+    "name_ar": "سلطة يوناني",
+    "category": "Salads",
+    "price_egp": 80,
+    "description": "Lettuce leaf, cucumber, tomatoes, green pepper, onion rings, topped with black olives and feta cheese; served with olive oil and basil dressing",
+    "source_page": 3,
+    "notes": ""
+  },
+  {
+    "item_id": "GJ009",
+    "name_en": "Greek Potatoes Salad",
+    "name_ar": "سلطة البطاطس على الطريقة اليونانية",
+    "category": "Salads",
+    "price_egp": 60,
+    "description": "Boiled potatoes, feta cheese, black olives, bell pepper, tomatoes and onions; served with tuna, olive oil and lemon dressing",
+    "source_page": 3,
+    "notes": ""
+  },
+  {
+    "item_id": "GJ010",
+    "name_en": "Traditional Lebanese Mezzah",
+    "name_ar": "السلطات اللبنانية التقليدية",
+    "category": "Salads",
+    "price_egp": 85,
+    "description": "Hommus, moutabel, babaganoush, fetta houmous, labna with zaatar, tabbouleh, kobbehah and sambousek",
+    "source_page": 3,
+    "notes": ""
+  },
+  {
+    "item_id": "GJ011",
+    "name_en": "Chicken Caesar Salad",
+    "name_ar": "سلطة القيصر بالفراخ",
+    "category": "Salads",
+    "price_egp": 100,
+    "description": "Romaine lettuce, shaved cheese with Caesar sauce, garlic croutons and chicken",
+    "source_page": 3,
+    "notes": ""
+  },
+  {
+    "item_id": "GJ012",
+    "name_en": "Egyptian Lentil Soup",
+    "name_ar": "حساء العدس المصري",
+    "category": "Soups",
+    "price_egp": 55,
+    "description": "Served with lemon and toasted pita croutons",
+    "source_page": 5,
+    "notes": ""
+  },
+  {
+    "item_id": "GJ013",
+    "name_en": "Tomato Cream Soup",
+    "name_ar": "حساء الطماطم",
+    "category": "Soups",
+    "price_egp": 60,
+    "description": "Tomato soup served with cream and fresh basil",
+    "source_page": 5,
+    "notes": ""
+  },
+  {
+    "item_id": "GJ014",
+    "name_en": "Minestrone Soup",
+    "name_ar": "حساء المينستروني",
+    "category": "Soups",
+    "price_egp": 60,
+    "description": "Farmer vegetable soup prepared in the Italian way",
+    "source_page": 5,
+    "notes": ""
+  },
+  {
+    "item_id": "GJ015",
+    "name_en": "Cream Of Mushroom Soup",
+    "name_ar": "شوربة مشروم بالكريمة",
+    "category": "Soups",
+    "price_egp": 75,
+    "description": "Served with cream and croutons",
+    "source_page": 5,
+    "notes": ""
+  },
+  {
+    "item_id": "GJ016",
+    "name_en": "Seafood Creamy Soup",
+    "name_ar": "شوربة سي فود بالكريم",
+    "category": "Soups",
+    "price_egp": 150,
+    "description": "Served with cream and croutons",
+    "source_page": 5,
+    "notes": ""
+  },
+  {
+    "item_id": "GJ017",
+    "name_en": "Soup of the day",
+    "name_ar": "حساء اليوم",
+    "category": "Soups",
+    "price_egp": 50,
+    "description": "Please ask for soup of the day",
+    "source_page": 5,
+    "notes": ""
+  },
+  {
+    "item_id": "GJ018",
+    "name_en": "Pizza Vegetarian",
+    "name_ar": "بيتزا خضروات",
+    "category": "Pizza",
+    "price_egp": 160,
+    "description": "A variety of vegetables of the season with mozzarella",
+    "source_page": 8,
+    "notes": ""
+  },
+  {
+    "item_id": "GJ019",
+    "name_en": "Pizza Margarita",
+    "name_ar": "بيتزا مارغريتا",
+    "category": "Pizza",
+    "price_egp": 155,
+    "description": "Tomato sauce, mozzarella cheese and oregano",
+    "source_page": 8,
+    "notes": ""
+  },
+  {
+    "item_id": "GJ020",
+    "name_en": "Plaza Pizza Quatro Formage",
+    "name_ar": "بيتزا جبن مشكلة",
+    "category": "Pizza",
+    "price_egp": 200,
+    "description": "Mozzarella, feta cheese, cheddar and blue cheese",
+    "source_page": 8,
+    "notes": "Transcribed spelling as printed; verify with restaurant if needed."
+  },
+  {
+    "item_id": "GJ021",
+    "name_en": "Pizza Marinara Sea food",
+    "name_ar": "بيتزا سي فود",
+    "category": "Pizza",
+    "price_egp": 255,
+    "description": "Tomato, mozzarella, calamari, crab, shrimps, oregano and olive oil",
+    "source_page": 8,
+    "notes": ""
+  },
+  {
+    "item_id": "GJ022",
+    "name_en": "Tuna Pizza",
+    "name_ar": "بيتزا تونة",
+    "category": "Pizza",
+    "price_egp": 205,
+    "description": "Tomato sauce, tuna, mozzarella, green pepper and black olives",
+    "source_page": 8,
+    "notes": ""
+  },
+  {
+    "item_id": "GJ023",
+    "name_en": "B.B.Q Pizza",
+    "name_ar": "باربيكيو بيتزا",
+    "category": "Pizza",
+    "price_egp": 205,
+    "description": "Chunks of chicken with smoky barbecue sauce and mozzarella",
+    "source_page": 8,
+    "notes": ""
+  },
+  {
+    "item_id": "GJ024",
+    "name_en": "Pepperoni Pizza",
+    "name_ar": "بيتزا بيبروني",
+    "category": "Pizza",
+    "price_egp": 215,
+    "description": "Tomato sauce, pepperoni, mozzarella, green pepper and black olives",
+    "source_page": 8,
+    "notes": ""
+  },
+  {
+    "item_id": "GJ025",
+    "name_en": "Melted Cheese Sandwich",
+    "name_ar": "توست الجبن الشيدر",
+    "category": "Sandwiches",
+    "price_egp": 110,
+    "description": "Melted cheddar cheese on toast; served with coleslaw and French fries",
+    "source_page": 10,
+    "notes": ""
+  },
+  {
+    "item_id": "GJ026",
+    "name_en": "Club Sandwich",
+    "name_ar": "كلوب ساندويتش",
+    "category": "Sandwiches",
+    "price_egp": 155,
+    "description": "Triple decker sandwich toasted with chicken, smoked beef, eggs and cheese; served with coleslaw and French fries",
+    "source_page": 10,
+    "notes": ""
+  },
+  {
+    "item_id": "GJ027",
+    "name_en": "Grilled Kofta Sandwich",
+    "name_ar": "ساندوتش الكفتة المشوي",
+    "category": "Sandwiches",
+    "price_egp": 165,
+    "description": "Served with pickles and fries",
+    "source_page": 10,
+    "notes": ""
+  },
+  {
+    "item_id": "GJ028",
+    "name_en": "Tornado Double Chicken Burgers",
+    "name_ar": "توريندو دبل برجر الدجاج",
+    "category": "Sandwiches",
+    "price_egp": 190,
+    "description": "Double crispy chicken with beef salami, melted cheese, French fries, mixed pickles, crispy onion slices and coleslaw",
+    "source_page": 10,
+    "notes": ""
+  },
+  {
+    "item_id": "GJ029",
+    "name_en": "Chessy Chicken Rall Sandwich",
+    "name_ar": "ساندوتش الدجاج الرول بالجبن",
+    "category": "Sandwiches",
+    "price_egp": 190,
+    "description": "Grilled marinated chicken topped with mozzarella cheese, wrapped in tortilla bread; served with pickles and French fries",
+    "source_page": 10,
+    "notes": "Transcribed spelling as printed; verify with restaurant if needed."
+  },
+  {
+    "item_id": "GJ030",
+    "name_en": "Steak & Burger Sandwich",
+    "name_ar": "ستيك وبرجر ساندويتش",
+    "category": "Sandwiches",
+    "price_egp": 205,
+    "description": "Beef burger with grilled shredded beef steak, melted cheese and French fries; served with sweet chili sauce",
+    "source_page": 10,
+    "notes": ""
+  },
+  {
+    "item_id": "GJ031",
+    "name_en": "Volcano Royal Double Burgers",
+    "name_ar": "فولكانو رويال بورجر",
+    "category": "Sandwiches",
+    "price_egp": 190,
+    "description": "Beef burger with sautéed mushroom and melted cheese; served with French fries, mixed pickles, crispy onion slices and coleslaw",
+    "source_page": 10,
+    "notes": ""
+  },
+  {
+    "item_id": "GJ032",
+    "name_en": "Shish Taouk Sandwich",
+    "name_ar": "شيش طاووق ساندوتش",
+    "category": "Sandwiches",
+    "price_egp": 165,
+    "description": "Marinated chunks of chicken with yoghurt mint sauce; served with pickles and French fries",
+    "source_page": 10,
+    "notes": ""
+  },
+  {
+    "item_id": "GJ033",
+    "name_en": "Super Crunchy Chicken Sandwich",
+    "name_ar": "دجاج سوبر كرانشي ساندوتش",
+    "category": "Sandwiches",
+    "price_egp": 180,
+    "description": "Strips of crunchy fried chicken topped with melted mozzarella cheese; served with coleslaw and French fries",
+    "source_page": 10,
+    "notes": ""
+  },
+  {
+    "item_id": "GJ034",
+    "name_en": "Super Mega Seafood Sandwich",
+    "name_ar": "ساندوتش سوبر ميجا سي فود",
+    "category": "Sandwiches",
+    "price_egp": 200,
+    "description": "Mixed cocktail of shrimps, calamari and crab with melted cheese; served with pickles and pink American sauce",
+    "source_page": 10,
+    "notes": ""
+  },
+  {
+    "item_id": "GJ035",
+    "name_en": "Seafood Tagine",
+    "name_ar": "طاجن السي فود الصيادية",
+    "category": "Main Courses",
+    "price_egp": 255,
+    "description": "Marinated seafood: fish fillet, shrimps, calamari and crab; served with Sayadia rice",
+    "source_page": 12,
+    "notes": ""
+  },
+  {
+    "item_id": "GJ036",
+    "name_en": "Creamy Cheese Seafood",
+    "name_ar": "سي فود بالكريمة والجبن",
+    "category": "Main Courses",
+    "price_egp": 275,
+    "description": "Baked marinated seafood: fish fillet, shrimps and calamari; served with creamy cheese sauce",
+    "source_page": 12,
+    "notes": ""
+  },
+  {
+    "item_id": "GJ037",
+    "name_en": "Grilled Or Fried Shrimps",
+    "name_ar": "جمبري مشوي أو مقلي",
+    "category": "Main Courses",
+    "price_egp": 457,
+    "description": "Served with Sayadia rice",
+    "source_page": 12,
+    "notes": ""
+  },
+  {
+    "item_id": "GJ038",
+    "name_en": "Fried or Grilled Fresh Calamari",
+    "name_ar": "الكاليماري الطازج مقلي أو مشوي",
+    "category": "Main Courses",
+    "price_egp": 260,
+    "description": "With lemon butter sauce, seasonal vegetables and rice",
+    "source_page": 12,
+    "notes": ""
+  },
+  {
+    "item_id": "GJ039",
+    "name_en": "Sea food cacciatore",
+    "name_ar": "طبق سي فود الصياد كاتشاتوري",
+    "category": "Main Courses",
+    "price_egp": 420,
+    "description": "Grilled fresh fish, shrimps and calamari with mashed potatoes and cacciatore sauce",
+    "source_page": 12,
+    "notes": ""
+  },
+  {
+    "item_id": "GJ040",
+    "name_en": "Grilled Beef Steak",
+    "name_ar": "شرائح اللحم البقري المشوي",
+    "category": "Main Courses",
+    "price_egp": 365,
+    "description": "Served with mashed potatoes and grilled vegetables; choice of mushroom or pepper or creamy blue cheese sauce",
+    "source_page": 12,
+    "notes": ""
+  },
+  {
+    "item_id": "GJ041",
+    "name_en": "Veal Escalope Mellanis",
+    "name_ar": "اسكالوب ميلانيز",
+    "category": "Main Courses",
+    "price_egp": 360,
+    "description": "Breaded veal escalope topped with mushroom, sausage and cheese; served with pasta tomato mushroom sauce",
+    "source_page": 12,
+    "notes": ""
+  },
+  {
+    "item_id": "GJ042",
+    "name_en": "Piccata Ala Lamoni",
+    "name_ar": "بيكاتا الليموني",
+    "category": "Main Courses",
+    "price_egp": 385,
+    "description": "Veal piccata in lemon olive oil sauce; served with butter spaghetti",
+    "source_page": 12,
+    "notes": ""
+  },
+  {
+    "item_id": "GJ043",
+    "name_en": "Oriental Mixed Grill",
+    "name_ar": "تشكيلة من المشويات الشرقية",
+    "category": "Main Courses",
+    "price_egp": 380,
+    "description": "On charcoal grill: beef kofta, chicken and trebianko meat; served with oriental rice",
+    "source_page": 12,
+    "notes": ""
+  },
+  {
+    "item_id": "GJ044",
+    "name_en": "Grilled Shish Taouk & Kofta",
+    "name_ar": "شيش طاووق دجاج مع كفتة مشوية على الفحم",
+    "category": "Main Courses",
+    "price_egp": 305,
+    "description": "Served with oriental rice",
+    "source_page": 12,
+    "notes": ""
+  },
+  {
+    "item_id": "GJ045",
+    "name_en": "Chicken Corden Blue",
+    "name_ar": "دجاج كوردن بلو",
+    "category": "Main Courses",
+    "price_egp": 290,
+    "description": "Fried stuffed chicken with cheese and smoked beef, topped with melted cheese and served with fries",
+    "source_page": 12,
+    "notes": ""
+  },
+  {
+    "item_id": "GJ046",
+    "name_en": "Mexican Chicken Fajitas",
+    "name_ar": "فاهيتا الدجاج المكسيكية",
+    "category": "Main Courses",
+    "price_egp": 247,
+    "description": "Grilled chicken strips with Mexican rice, sour cream sauce and tortilla bread; served with Mexican sauce",
+    "source_page": 12,
+    "notes": ""
+  },
+  {
+    "item_id": "GJ047",
+    "name_en": "Baked Chessey chicken",
+    "name_ar": "صدور الدجاج مع الجبن والريحان",
+    "category": "Main Courses",
+    "price_egp": 265,
+    "description": "Baked chicken breast with basil; served with butter spaghetti and cheese",
+    "source_page": 12,
+    "notes": ""
+  },
+  {
+    "item_id": "GJ048",
+    "name_en": "Grilled Chicken",
+    "name_ar": "دجاج مشوي",
+    "category": "Main Courses",
+    "price_egp": 307,
+    "description": "Marinated half boneless chicken with rosemary and yoghurt; grilled on charcoal with sautéed vegetables",
+    "source_page": 12,
+    "notes": ""
+  },
+  {
+    "item_id": "GJ049",
+    "name_en": "Lebanese Grill",
+    "name_ar": "المشويات اللبنانية",
+    "category": "Main Courses",
+    "price_egp": 460,
+    "description": "Shish, steak, veal cutlet, beef kofta and vegetables; served with oriental rice",
+    "source_page": 12,
+    "notes": ""
+  },
+  {
+    "item_id": "GJ050",
+    "name_en": "Paneer Chicken",
+    "name_ar": "فراخ بانير",
+    "category": "Main Courses",
+    "price_egp": 300,
+    "description": "Served with spaghetti pasta and French fries",
+    "source_page": 12,
+    "notes": ""
+  },
+  {
+    "item_id": "GJ051",
+    "name_en": "Grilled or Fried 2 Fish Fillet",
+    "name_ar": "شرائح سمك الفيلية مشوي أو مقلي",
+    "category": "Fish Meals",
+    "price_egp": 275,
+    "description": "Served with Sayadia rice, potatoes, sautéed vegetables and tahina salad",
+    "source_page": 14,
+    "notes": ""
+  },
+  {
+    "item_id": "GJ052",
+    "name_en": "2 Bouri & Boulti Fresh Fish",
+    "name_ar": "2 سمكة بوري وبلطي مشوي أو مقلي",
+    "category": "Fish Meals",
+    "price_egp": 385,
+    "description": "Choice of grilled or fried two fresh Bouri and Boulti fish; served with Sayadia rice and tahina salad",
+    "source_page": 14,
+    "notes": ""
+  },
+  {
+    "item_id": "GJ053",
+    "name_en": "Boulti Fish & Calamari",
+    "name_ar": "عدد 1 سمك بلطي + شرائح الكاليماري",
+    "category": "Fish Meals",
+    "price_egp": 335,
+    "description": "Choice of grilled or fried Boulti fish and calamari; served with Sayadia rice and tahina salad",
+    "source_page": 14,
+    "notes": ""
+  },
+  {
+    "item_id": "GJ054",
+    "name_en": "Denac Fish",
+    "name_ar": "عدد 1 سمكة دنيس",
+    "category": "Fish Meals",
+    "price_egp": 490,
+    "description": "Choice of grilled or fried Denac fish; served with Sayadia rice and tahina salad",
+    "source_page": 14,
+    "notes": ""
+  },
+  {
+    "item_id": "GJ055",
+    "name_en": "Bouri Fish & Calamari",
+    "name_ar": "عدد 1 سمك بوري + شرائح الكاليماري",
+    "category": "Fish Meals",
+    "price_egp": 400,
+    "description": "Choice of grilled or fried Bouri fish and calamari; served with Sayadia rice and tahina salad",
+    "source_page": 14,
+    "notes": ""
+  },
+  {
+    "item_id": "GJ056",
+    "name_en": "Grilled Fresh Fillet Mullet & Fried Calamari",
+    "name_ar": "سمك بوري مشوي مع الكاليماري المقلي",
+    "category": "Fish Meals",
+    "price_egp": 440,
+    "description": "With grilled marinated shrimps, herbs butter sauce and Sayadia rice",
+    "source_page": 14,
+    "notes": ""
+  },
+  {
+    "item_id": "GJ057",
+    "name_en": "Fried Barbonya 2 Fish",
+    "name_ar": "عدد 2 سمك باربوني المقلي",
+    "category": "Fish Meals",
+    "price_egp": 365,
+    "description": "Served with Sayadia rice and tahina salad",
+    "source_page": 14,
+    "notes": ""
+  },
+  {
+    "item_id": "GJ058",
+    "name_en": "Baked lasagnia",
+    "name_ar": "لازانيا",
+    "category": "Pasta",
+    "price_egp": 210,
+    "description": "Layers of sliced pasta served with Italian minced tomato sauce, Béchamel and mozzarella cheese",
+    "source_page": 16,
+    "notes": "Transcribed spelling as printed; verify with restaurant if needed."
+  },
+  {
+    "item_id": "GJ059",
+    "name_en": "Napolitana",
+    "name_ar": "مكرونة نابوليتانا مع صلصة الطماطم",
+    "category": "Pasta",
+    "price_egp": 70,
+    "description": "Pasta in a tomato sauce",
+    "source_page": 16,
+    "notes": ""
+  },
+  {
+    "item_id": "GJ060",
+    "name_en": "Bolognaise",
+    "name_ar": "مكرونة مع صوص البولونيز",
+    "category": "Pasta",
+    "price_egp": 150,
+    "description": "Pasta in a tomato meat sauce",
+    "source_page": 16,
+    "notes": ""
+  },
+  {
+    "item_id": "GJ061",
+    "name_en": "Carbonara",
+    "name_ar": "كاربونارا",
+    "category": "Pasta",
+    "price_egp": 150,
+    "description": "Pasta with smoked beef, garlic and mushroom; fresh cream, basil and cheese",
+    "source_page": 16,
+    "notes": ""
+  },
+  {
+    "item_id": "GJ062",
+    "name_en": "Alfredo",
+    "name_ar": "الفريدو",
+    "category": "Pasta",
+    "price_egp": 135,
+    "description": "Pasta with chicken and mushroom fresh cream, basil and cheese",
+    "source_page": 16,
+    "notes": ""
+  },
+  {
+    "item_id": "GJ063",
+    "name_en": "Marinara Sea food",
+    "name_ar": "مكرونة اسباجتي بفواكه البحر",
+    "category": "Pasta",
+    "price_egp": 255,
+    "description": "Seafood spaghetti in tomato sauce or cream sauce and garlic basil",
+    "source_page": 16,
+    "notes": ""
+  },
+  {
+    "item_id": "GJ064",
+    "name_en": "Shrimps Florentine",
+    "name_ar": "مكرونة بالجمبري فلورنتين",
+    "category": "Pasta",
+    "price_egp": 310,
+    "description": "Spaghetti with shrimps, spinach, basil and garlic cream sauce",
+    "source_page": 16,
+    "notes": ""
+  },
+  {
+    "item_id": "GJ065",
+    "name_en": "Vegetables tagen",
+    "name_ar": "طاجن خضروات مقدم مع الأرز الأبيض",
+    "category": "Sides",
+    "price_egp": 75,
+    "description": "Served with plain white rice",
+    "source_page": 16,
+    "notes": ""
+  },
+  {
+    "item_id": "GJ066",
+    "name_en": "White Rice / Vermacilli Rice",
+    "name_ar": "أرز أبيض أو شعرية",
+    "category": "Sides",
+    "price_egp": 60,
+    "description": "",
+    "source_page": 16,
+    "notes": ""
+  },
+  {
+    "item_id": "GJ067",
+    "name_en": "Khalta Rice",
+    "name_ar": "أرز بالخلطة والمكسرات",
+    "category": "Sides",
+    "price_egp": 65,
+    "description": "",
+    "source_page": 16,
+    "notes": ""
+  },
+  {
+    "item_id": "GJ068",
+    "name_en": "Boglonaise Rice",
+    "name_ar": "أرز بولونيز",
+    "category": "Sides",
+    "price_egp": 90,
+    "description": "",
+    "source_page": 16,
+    "notes": ""
+  },
+  {
+    "item_id": "GJ069",
+    "name_en": "Jewel Seafood Rice",
+    "name_ar": "جويل أرز سيفود",
+    "category": "Sides",
+    "price_egp": 150,
+    "description": "",
+    "source_page": 16,
+    "notes": ""
+  },
+  {
+    "item_id": "GJ070",
+    "name_en": "French Fries",
+    "name_ar": "بطاطس فرنش فرايز",
+    "category": "Sides",
+    "price_egp": 40,
+    "description": "",
+    "source_page": 16,
+    "notes": ""
+  },
+  {
+    "item_id": "GJ071",
+    "name_en": "Mixed Sauteed Vegetables",
+    "name_ar": "طبق تشكيلة من خضروات السوتيه",
+    "category": "Sides",
+    "price_egp": 50,
+    "description": "",
+    "source_page": 16,
+    "notes": ""
+  },
+  {
+    "item_id": "GJ072",
+    "name_en": "Brielle",
+    "name_ar": "برييل",
+    "category": "Soft Drinks",
+    "price_egp": 50,
+    "description": "",
+    "source_page": 18,
+    "notes": ""
+  },
+  {
+    "item_id": "GJ073",
+    "name_en": "Diet Sprite",
+    "name_ar": "دايت سبرايت",
+    "category": "Soft Drinks",
+    "price_egp": 40,
+    "description": "",
+    "source_page": 18,
+    "notes": ""
+  },
+  {
+    "item_id": "GJ074",
+    "name_en": "Sprite",
+    "name_ar": "سبرايت",
+    "category": "Soft Drinks",
+    "price_egp": 40,
+    "description": "",
+    "source_page": 18,
+    "notes": ""
+  },
+  {
+    "item_id": "GJ075",
+    "name_en": "Fanta",
+    "name_ar": "فانتا",
+    "category": "Soft Drinks",
+    "price_egp": 40,
+    "description": "",
+    "source_page": 18,
+    "notes": ""
+  },
+  {
+    "item_id": "GJ076",
+    "name_en": "Coca cola Cans",
+    "name_ar": "كوكاكولا",
+    "category": "Soft Drinks",
+    "price_egp": 40,
+    "description": "",
+    "source_page": 18,
+    "notes": ""
+  },
+  {
+    "item_id": "GJ077",
+    "name_en": "Cola Zero",
+    "name_ar": "كولا زيرو",
+    "category": "Soft Drinks",
+    "price_egp": 40,
+    "description": "",
+    "source_page": 18,
+    "notes": ""
+  },
+  {
+    "item_id": "GJ078",
+    "name_en": "Schweppes Mandarin",
+    "name_ar": "شويبس يوسفي",
+    "category": "Soft Drinks",
+    "price_egp": 45,
+    "description": "",
+    "source_page": 18,
+    "notes": ""
+  },
+  {
+    "item_id": "GJ079",
+    "name_en": "Schweppes Gold Pineapple",
+    "name_ar": "شويبس جولد اناناس",
+    "category": "Soft Drinks",
+    "price_egp": 45,
+    "description": "",
+    "source_page": 18,
+    "notes": ""
+  },
+  {
+    "item_id": "GJ080",
+    "name_en": "Schweppes Gold Apple",
+    "name_ar": "شويبس جولد تفاح",
+    "category": "Soft Drinks",
+    "price_egp": 45,
+    "description": "",
+    "source_page": 18,
+    "notes": ""
+  },
+  {
+    "item_id": "GJ081",
+    "name_en": "Red Bull",
+    "name_ar": "ريد بول",
+    "category": "Soft Drinks",
+    "price_egp": 100,
+    "description": "",
+    "source_page": 18,
+    "notes": ""
+  },
+  {
+    "item_id": "GJ082",
+    "name_en": "Mineral water Small",
+    "name_ar": "مياه معدنية صغيرة",
+    "category": "Water",
+    "price_egp": 20,
+    "description": "",
+    "source_page": 18,
+    "notes": ""
+  },
+  {
+    "item_id": "GJ083",
+    "name_en": "Mineral water Large",
+    "name_ar": "مياه معدنية كبيرة",
+    "category": "Water",
+    "price_egp": 25,
+    "description": "",
+    "source_page": 18,
+    "notes": ""
+  },
+  {
+    "item_id": "GJ084",
+    "name_en": "Sparkling water",
+    "name_ar": "مياه فوارة",
+    "category": "Water",
+    "price_egp": 40,
+    "description": "",
+    "source_page": 18,
+    "notes": ""
+  },
+  {
+    "item_id": "GJ085",
+    "name_en": "Turkish Coffee",
+    "name_ar": "قهوة تركي (س، د)",
+    "category": "Hot Drinks",
+    "price_egp": "35–55",
+    "description": "",
+    "source_page": 18,
+    "notes": ""
+  },
+  {
+    "item_id": "GJ086",
+    "name_en": "French coffee",
+    "name_ar": "قهوة فرنساوي",
+    "category": "Hot Drinks",
+    "price_egp": 50,
+    "description": "",
+    "source_page": 18,
+    "notes": ""
+  },
+  {
+    "item_id": "GJ087",
+    "name_en": "Lipton Tea",
+    "name_ar": "شاي ليبتون",
+    "category": "Hot Drinks",
+    "price_egp": 20,
+    "description": "",
+    "source_page": 18,
+    "notes": ""
+  },
+  {
+    "item_id": "GJ088",
+    "name_en": "Espresso coffee (S.D)",
+    "name_ar": "بن اسبريسو (س، د)",
+    "category": "Hot Drinks",
+    "price_egp": "60–70",
+    "description": "",
+    "source_page": 18,
+    "notes": ""
+  },
+  {
+    "item_id": "GJ089",
+    "name_en": "Cappuccino",
+    "name_ar": "كابتشينو",
+    "category": "Hot Drinks",
+    "price_egp": 80,
+    "description": "",
+    "source_page": 18,
+    "notes": ""
+  },
+  {
+    "item_id": "GJ090",
+    "name_en": "Mint",
+    "name_ar": "نعناع",
+    "category": "Hot Drinks",
+    "price_egp": 25,
+    "description": "",
+    "source_page": 18,
+    "notes": ""
+  },
+  {
+    "item_id": "GJ091",
+    "name_en": "Anise packet",
+    "name_ar": "ينسون باكيت",
+    "category": "Hot Drinks",
+    "price_egp": 25,
+    "description": "",
+    "source_page": 18,
+    "notes": ""
+  },
+  {
+    "item_id": "GJ092",
+    "name_en": "Green Tea",
+    "name_ar": "شاي أخضر",
+    "category": "Hot Drinks",
+    "price_egp": 30,
+    "description": "",
+    "source_page": 18,
+    "notes": ""
+  },
+  {
+    "item_id": "GJ093",
+    "name_en": "Hot Cider",
+    "name_ar": "هوت سيدر",
+    "category": "Hot Drinks",
+    "price_egp": 60,
+    "description": "",
+    "source_page": 18,
+    "notes": ""
+  },
+  {
+    "item_id": "GJ094",
+    "name_en": "Hibiscus leaves",
+    "name_ar": "كركديه",
+    "category": "Hot Drinks",
+    "price_egp": 25,
+    "description": "",
+    "source_page": 18,
+    "notes": ""
+  },
+  {
+    "item_id": "GJ095",
+    "name_en": "Flavored Tea",
+    "name_ar": "شاي ليبتون نكهات مختلفة",
+    "category": "Hot Drinks",
+    "price_egp": 25,
+    "description": "",
+    "source_page": 18,
+    "notes": ""
+  },
+  {
+    "item_id": "GJ096",
+    "name_en": "Hot Chocolate",
+    "name_ar": "هوت شوكولاتة",
+    "category": "Hot Drinks",
+    "price_egp": 90,
+    "description": "",
+    "source_page": 18,
+    "notes": ""
+  },
+  {
+    "item_id": "GJ097",
+    "name_en": "Nescafe",
+    "name_ar": "نسكافيه باللبن",
+    "category": "Hot Drinks",
+    "price_egp": 60,
+    "description": "",
+    "source_page": 18,
+    "notes": ""
+  },
+  {
+    "item_id": "GJ098",
+    "name_en": "Black Coffee",
+    "name_ar": "بلاك كافيه",
+    "category": "Hot Drinks",
+    "price_egp": 55,
+    "description": "",
+    "source_page": 18,
+    "notes": ""
+  },
+  {
+    "item_id": "GJ099",
+    "name_en": "Cinnamon & Ginger",
+    "name_ar": "قرفة بالجنزبيل",
+    "category": "Hot Drinks",
+    "price_egp": 25,
+    "description": "",
+    "source_page": 18,
+    "notes": ""
+  },
+  {
+    "item_id": "GJ100",
+    "name_en": "Fresh Orange Juice",
+    "name_ar": "عصير برتقال فريش",
+    "category": "Fresh Juice",
+    "price_egp": 45,
+    "description": "",
+    "source_page": 20,
+    "notes": ""
+  },
+  {
+    "item_id": "GJ101",
+    "name_en": "Fresh Guava Juice",
+    "name_ar": "عصير جوافة فريش",
+    "category": "Fresh Juice",
+    "price_egp": 75,
+    "description": "",
+    "source_page": 20,
+    "notes": ""
+  },
+  {
+    "item_id": "GJ102",
+    "name_en": "Fresh Strawberry Juice",
+    "name_ar": "عصير فراولة فريش",
+    "category": "Fresh Juice",
+    "price_egp": 75,
+    "description": "",
+    "source_page": 20,
+    "notes": ""
+  },
+  {
+    "item_id": "GJ103",
+    "name_en": "Fresh Mango Juice",
+    "name_ar": "عصير مانجو فريش",
+    "category": "Fresh Juice",
+    "price_egp": 80,
+    "description": "",
+    "source_page": 20,
+    "notes": ""
+  },
+  {
+    "item_id": "GJ104",
+    "name_en": "Fresh Lemon Juice",
+    "name_ar": "عصير ليمون فريش",
+    "category": "Fresh Juice",
+    "price_egp": 45,
+    "description": "",
+    "source_page": 20,
+    "notes": ""
+  },
+  {
+    "item_id": "GJ105",
+    "name_en": "Fresh Lemon With Mint Juice",
+    "name_ar": "عصير ليمون بالنعناع",
+    "category": "Fresh Juice",
+    "price_egp": 60,
+    "description": "",
+    "source_page": 20,
+    "notes": ""
+  },
+  {
+    "item_id": "GJ106",
+    "name_en": "Seasonal Fresh Juice",
+    "name_ar": "عصائر الموسم الفريش",
+    "category": "Fresh Juice",
+    "price_egp": 65,
+    "description": "",
+    "source_page": 20,
+    "notes": ""
+  },
+  {
+    "item_id": "GJ107",
+    "name_en": "Apple mint",
+    "name_ar": "ابل منت",
+    "category": "Fresh Mocktails",
+    "price_egp": 80,
+    "description": "Apple, mint, peach and kiwi",
+    "source_page": 20,
+    "notes": ""
+  },
+  {
+    "item_id": "GJ108",
+    "name_en": "Virgin Pinna Colada",
+    "name_ar": "فيرجين بينا كولادا",
+    "category": "Fresh Mocktails",
+    "price_egp": 80,
+    "description": "Cream coconut, pineapple juice and milk",
+    "source_page": 20,
+    "notes": ""
+  },
+  {
+    "item_id": "GJ109",
+    "name_en": "Banana Orange",
+    "name_ar": "بنانا اورنج",
+    "category": "Fresh Mocktails",
+    "price_egp": 80,
+    "description": "Banana, orange and freshly squeezed lime",
+    "source_page": 20,
+    "notes": ""
+  },
+  {
+    "item_id": "GJ110",
+    "name_en": "Guava Cocktail",
+    "name_ar": "جوافة كوكتيل",
+    "category": "Fresh Mocktails",
+    "price_egp": 80,
+    "description": "Guava and mint",
+    "source_page": 20,
+    "notes": ""
+  },
+  {
+    "item_id": "GJ111",
+    "name_en": "Florida Cocktail",
+    "name_ar": "فلوريدا كوكتيل",
+    "category": "Fresh Mocktails",
+    "price_egp": 80,
+    "description": "Mango, guava, orange and grenadine syrup",
+    "source_page": 20,
+    "notes": ""
+  },
+  {
+    "item_id": "GJ112",
+    "name_en": "Milk Shakes Chocolate",
+    "name_ar": "ميلك شيك شوكولاتة",
+    "category": "Milk Shakes",
+    "price_egp": 95,
+    "description": "",
+    "source_page": 20,
+    "notes": ""
+  },
+  {
+    "item_id": "GJ113",
+    "name_en": "Milk Shakes Banana",
+    "name_ar": "ميلك شيك موز",
+    "category": "Milk Shakes",
+    "price_egp": 95,
+    "description": "",
+    "source_page": 20,
+    "notes": ""
+  },
+  {
+    "item_id": "GJ114",
+    "name_en": "Milk Shakes Strawberry",
+    "name_ar": "ميلك شيك فراولة",
+    "category": "Milk Shakes",
+    "price_egp": 95,
+    "description": "",
+    "source_page": 20,
+    "notes": ""
+  },
+  {
+    "item_id": "GJ115",
+    "name_en": "Milk Shakes Vanilla",
+    "name_ar": "ميلك شيك فانيليا",
+    "category": "Milk Shakes",
+    "price_egp": 95,
+    "description": "",
+    "source_page": 20,
+    "notes": ""
+  },
+  {
+    "item_id": "GJ116",
+    "name_en": "Milk Shakes Mango",
+    "name_ar": "ميلك شيك مانجو",
+    "category": "Milk Shakes",
+    "price_egp": 95,
+    "description": "",
+    "source_page": 20,
+    "notes": ""
+  },
+  {
+    "item_id": "GJ117",
+    "name_en": "Smoothie",
+    "name_ar": "سموزي بأنواعه",
+    "category": "Milk Shakes",
+    "price_egp": 95,
+    "description": "",
+    "source_page": 20,
+    "notes": ""
+  },
+  {
+    "item_id": "GJ118",
+    "name_en": "Sun Shin",
+    "name_ar": "سن شاين",
+    "category": "Iced Drinks",
+    "price_egp": 55,
+    "description": "Sprite, lime and grenadine",
+    "source_page": 20,
+    "notes": ""
+  },
+  {
+    "item_id": "GJ119",
+    "name_en": "Virgin Mojitos",
+    "name_ar": "فيرجين موهيتو",
+    "category": "Iced Drinks",
+    "price_egp": 55,
+    "description": "Sprite, fresh mint, brown sugar, crushed ice and mint syrup",
+    "source_page": 20,
+    "notes": ""
+  },
+  {
+    "item_id": "GJ120",
+    "name_en": "Ice Tea",
+    "name_ar": "شاي مثلج",
+    "category": "Iced Drinks",
+    "price_egp": 50,
+    "description": "",
+    "source_page": 20,
+    "notes": ""
+  },
+  {
+    "item_id": "GJ121",
+    "name_en": "Ice Coffee",
+    "name_ar": "قهوة مثلجة",
+    "category": "Iced Drinks",
+    "price_egp": 60,
+    "description": "",
+    "source_page": 20,
+    "notes": ""
+  },
+  {
+    "item_id": "GJ122",
+    "name_en": "Ice Mocha",
+    "name_ar": "ايس موكا",
+    "category": "Iced Drinks",
+    "price_egp": 80,
+    "description": "",
+    "source_page": 20,
+    "notes": ""
+  },
+  {
+    "item_id": "GJ123",
+    "name_en": "Frapetchino",
+    "name_ar": "فرابتشينو",
+    "category": "Iced Drinks",
+    "price_egp": 80,
+    "description": "",
+    "source_page": 20,
+    "notes": "Transcribed spelling as printed; verify with restaurant if needed."
+  },
+  {
+    "item_id": "GJ124",
+    "name_en": "Chocolate Aglacie",
+    "name_ar": "شيكولاتة اجلادسية",
+    "category": "Iced Drinks",
+    "price_egp": 70,
+    "description": "",
+    "source_page": 20,
+    "notes": "Transcribed spelling as printed; verify with restaurant if needed."
+  },
+  {
+    "item_id": "GJ125",
+    "name_en": "Om Ali",
+    "name_ar": "أم علي",
+    "category": "Desserts",
+    "price_egp": 85,
+    "description": "Medley of baked crispy flaky puff pastry dough with dried grapes, mixed nuts, coconut and cream",
+    "source_page": 21,
+    "notes": ""
+  },
+  {
+    "item_id": "GJ126",
+    "name_en": "Oriental Rice Pudding With Nuts",
+    "name_ar": "أرز باللبن والمكسرات",
+    "category": "Desserts",
+    "price_egp": 95,
+    "description": "",
+    "source_page": 21,
+    "notes": ""
+  },
+  {
+    "item_id": "GJ127",
+    "name_en": "Chocolate Fudge Cake",
+    "name_ar": "كيك الشيكولاتة مع صوص الشيكولاتة",
+    "category": "Desserts",
+    "price_egp": 100,
+    "description": "Served with chocolate sauce",
+    "source_page": 21,
+    "notes": ""
+  },
+  {
+    "item_id": "GJ128",
+    "name_en": "Cream Caramel",
+    "name_ar": "كريم كراميل",
+    "category": "Desserts",
+    "price_egp": 100,
+    "description": "Served with caramel sauce",
+    "source_page": 21,
+    "notes": ""
+  },
+  {
+    "item_id": "GJ129",
+    "name_en": "Chesse Cake",
+    "name_ar": "تشيز كيك",
+    "category": "Desserts",
+    "price_egp": 110,
+    "description": "Zesty cheesecake caramel loutes flavoured",
+    "source_page": 21,
+    "notes": "Transcribed spelling as printed; verify with restaurant if needed."
+  },
+  {
+    "item_id": "GJ130",
+    "name_en": "Crepe",
+    "name_ar": "كريب",
+    "category": "Desserts",
+    "price_egp": 100,
+    "description": "Crepe with banana and chocolate sauce; served with vanilla ice cream",
+    "source_page": 21,
+    "notes": ""
+  },
+  {
+    "item_id": "GJ131",
+    "name_en": "Sliced Fresh Fruit Platter",
+    "name_ar": "طبق من فواكه الموسم المقطعة شرائح",
+    "category": "Desserts",
+    "price_egp": 60,
+    "description": "",
+    "source_page": 21,
+    "notes": ""
+  },
+  {
+    "item_id": "GJ132",
+    "name_en": "Seasonal fresh fruit Salad",
+    "name_ar": "سلطة فواكه الموسم الطازج",
+    "category": "Desserts",
+    "price_egp": 70,
+    "description": "",
+    "source_page": 21,
+    "notes": ""
+  },
+  {
+    "item_id": "GJ133",
+    "name_en": "Coupe Jacke",
+    "name_ar": "كوب جاك",
+    "category": "Desserts",
+    "price_egp": 60,
+    "description": "Selection of seasonal fruits salad served with ice cream",
+    "source_page": 21,
+    "notes": "Transcribed spelling as printed; verify with restaurant if needed."
+  },
+  {
+    "item_id": "GJ134",
+    "name_en": "Your Choice Of Ice Cream 1 Scoop",
+    "name_ar": "اختياركم من الايس كريم 1 بولة",
+    "category": "Desserts",
+    "price_egp": 60,
+    "description": "",
+    "source_page": 21,
+    "notes": ""
+  }
+]

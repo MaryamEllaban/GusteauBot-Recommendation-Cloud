@@ -1,0 +1,6 @@
+fold,original_train_ratings,sub_train_ratings,validation_ratings,sub_train_users,validation_users,sub_train_items,validation_items,train_validation_overlap,all_ratings_preserved
+1,17613,14129,3484,1000,1000,134,134,False,True
+2,17813,14258,3555,1000,1000,134,134,False,True
+3,18000,14385,3615,1000,1000,134,134,False,True
+4,18178,14488,3690,1000,1000,134,134,False,True
+5,18356,14666,3690,1000,1000,134,134,False,True

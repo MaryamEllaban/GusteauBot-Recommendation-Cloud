@@ -1,0 +1,18 @@
+{
+    "total_users": 1004,
+    "users_with_ratings": 1000,
+    "users_without_ratings": 4,
+    "total_items": 134,
+    "total_ratings": 22490,
+    "matrix_rows": 1004,
+    "matrix_columns": 134,
+    "possible_ratings": 134536,
+    "missing_cells": 112046,
+    "density_percentage": 16.72,
+    "sparsity_percentage": 83.28,
+    "average_rating": 3.22,
+    "min_user_ratings": 15,
+    "max_user_ratings": 30,
+    "min_item_ratings": 139,
+    "max_item_ratings": 204
+}

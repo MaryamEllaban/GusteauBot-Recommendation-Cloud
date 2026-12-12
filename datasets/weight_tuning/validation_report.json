@@ -1,0 +1,72 @@
+{
+    "method": "Per-user 80/20 split inside each original cross-validation training fold",
+    "n_folds": 5,
+    "random_seed": 20261211,
+    "validation_fraction": 0.2,
+    "original_test_files_modified": false,
+    "all_users_present_in_both_sets": true,
+    "no_train_validation_overlap": true,
+    "all_original_training_ratings_preserved": true,
+    "folds": [
+        {
+            "fold": 1,
+            "original_train_ratings": 17613,
+            "sub_train_ratings": 14129,
+            "validation_ratings": 3484,
+            "sub_train_users": 1000,
+            "validation_users": 1000,
+            "sub_train_items": 134,
+            "validation_items": 134,
+            "train_validation_overlap": false,
+            "all_ratings_preserved": true
+        },
+        {
+            "fold": 2,
+            "original_train_ratings": 17813,
+            "sub_train_ratings": 14258,
+            "validation_ratings": 3555,
+            "sub_train_users": 1000,
+            "validation_users": 1000,
+            "sub_train_items": 134,
+            "validation_items": 134,
+            "train_validation_overlap": false,
+            "all_ratings_preserved": true
+        },
+        {
+            "fold": 3,
+            "original_train_ratings": 18000,
+            "sub_train_ratings": 14385,
+            "validation_ratings": 3615,
+            "sub_train_users": 1000,
+            "validation_users": 1000,
+            "sub_train_items": 134,
+            "validation_items": 134,
+            "train_validation_overlap": false,
+            "all_ratings_preserved": true
+        },
+        {
+            "fold": 4,
+            "original_train_ratings": 18178,
+            "sub_train_ratings": 14488,
+            "validation_ratings": 3690,
+            "sub_train_users": 1000,
+            "validation_users": 1000,
+            "sub_train_items": 134,
+            "validation_items": 134,
+            "train_validation_overlap": false,
+            "all_ratings_preserved": true
+        },
+        {
+            "fold": 5,
+            "original_train_ratings": 18356,
+            "sub_train_ratings": 14666,
+            "validation_ratings": 3690,
+            "sub_train_users": 1000,
+            "validation_users": 1000,
+            "sub_train_items": 134,
+            "validation_items": 134,
+            "train_validation_overlap": false,
+            "all_ratings_preserved": true
+        }
+    ]
+}

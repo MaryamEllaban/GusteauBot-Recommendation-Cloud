@@ -1,0 +1,10 @@
+{
+    "method": "Per-user 5-Fold Cross-Validation",
+    "n_splits": 5,
+    "random_seed": 20261210,
+    "total_ratings": 22490,
+    "total_users": 1000,
+    "total_items": 134,
+    "all_ratings_tested_exactly_once": true,
+    "train_test_overlap": false
+}
